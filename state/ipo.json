@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:10:57.943Z",
+  "updatedAt": "2026-12-01T11:07:10.961Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -174,12 +174,12 @@
       "name": "엔키화이트햇",
       "subStart": "2026-12-01",
       "subEnd": "2026-12-02",
-      "finalPrice": null,
+      "finalPrice": "16,500",
       "hopePrice": "13,000~16,500",
       "ratio": null,
       "underwriter": "신영증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2343",
-      "listingDate": null
+      "listingDate": "2026-12-11"
     },
     "2348": {
       "no": "2348",
@@ -234,7 +234,7 @@
       "name": "우리투자스팩1호",
       "subStart": "2026-12-02",
       "subEnd": "2026-12-03",
-      "finalPrice": null,
+      "finalPrice": "2,000",
       "hopePrice": "2,000~2,000",
       "ratio": null,
       "underwriter": "우리투자증권",
