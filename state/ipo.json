@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:20:59.481Z",
+  "updatedAt": "2026-12-03T21:43:49.873Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -24,18 +24,6 @@
       "underwriter": "미래에셋증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2325",
       "listingDate": "2026-11-11"
-    },
-    "2328": {
-      "no": "2328",
-      "name": "인텔리빅스",
-      "subStart": "2026-10-21",
-      "subEnd": "2026-10-22",
-      "finalPrice": "9,000",
-      "hopePrice": "7,600~9,000",
-      "ratio": "1410.87:1",
-      "underwriter": "미래에셋증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2328",
-      "listingDate": "2026-10-30"
     },
     "2329": {
       "no": "2329",
@@ -176,7 +164,7 @@
       "subEnd": "2026-12-02",
       "finalPrice": "16,500",
       "hopePrice": "13,000~16,500",
-      "ratio": null,
+      "ratio": "523.63:1",
       "underwriter": "신영증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2343",
       "listingDate": "2026-12-11"
@@ -236,7 +224,7 @@
       "subEnd": "2026-12-03",
       "finalPrice": "2,000",
       "hopePrice": "2,000~2,000",
-      "ratio": null,
+      "ratio": "145.33",
       "underwriter": "우리투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2354",
       "listingDate": null
@@ -359,6 +347,18 @@
       "ratio": null,
       "underwriter": "NH투자증권,유진투자증권,BNK투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2364",
+      "listingDate": null
+    },
+    "2365": {
+      "no": "2365",
+      "name": "BNK스팩4호",
+      "subStart": "2027-01-11",
+      "subEnd": "2027-01-12",
+      "finalPrice": null,
+      "hopePrice": "2,000~2,000",
+      "ratio": null,
+      "underwriter": "BNK투자증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2365",
       "listingDate": null
     }
   }
