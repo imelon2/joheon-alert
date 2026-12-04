@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:11:22.651Z",
+  "updatedAt": "2026-12-04T11:12:10.712Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -24,6 +24,18 @@
       "underwriter": "미래에셋증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2325",
       "listingDate": "2026-11-11"
+    },
+    "2328": {
+      "no": "2328",
+      "name": "인텔리빅스",
+      "subStart": "2026-10-21",
+      "subEnd": "2026-10-22",
+      "finalPrice": "9,000",
+      "hopePrice": "7,600~9,000",
+      "ratio": "1410.87:1",
+      "underwriter": "미래에셋증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2328",
+      "listingDate": "2026-10-30"
     },
     "2329": {
       "no": "2329",
@@ -181,18 +193,6 @@
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2348",
       "listingDate": null
     },
-    "2351": {
-      "no": "2351",
-      "name": "이노보테라퓨틱스",
-      "subStart": "2026-12-07",
-      "subEnd": "2026-12-08",
-      "finalPrice": null,
-      "hopePrice": "20,000~24,000",
-      "ratio": null,
-      "underwriter": "한국투자증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2351",
-      "listingDate": null
-    },
     "2352": {
       "no": "2352",
       "name": "유캐스트",
@@ -227,7 +227,7 @@
       "ratio": "145.33",
       "underwriter": "우리투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2354",
-      "listingDate": null
+      "listingDate": "2026-12-14"
     },
     "2355": {
       "no": "2355",
