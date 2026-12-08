@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:23:12.692Z",
+  "updatedAt": "2026-12-08T07:50:27.987Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -12,6 +12,18 @@
       "underwriter": "하나증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2321",
       "listingDate": "2026-11-24"
+    },
+    "2322": {
+      "no": "2322",
+      "name": "티앤이코리아",
+      "subStart": "2026-10-20",
+      "subEnd": "2026-10-21",
+      "finalPrice": "15,300",
+      "hopePrice": "12,600~15,300",
+      "ratio": "1253.39:1",
+      "underwriter": "신한투자증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2322",
+      "listingDate": "2026-10-29"
     },
     "2325": {
       "no": "2325",
@@ -210,12 +222,12 @@
       "name": "인터엑스",
       "subStart": "2026-12-09",
       "subEnd": "2026-12-10",
-      "finalPrice": null,
+      "finalPrice": "8,000",
       "hopePrice": "10,000~13,000",
       "ratio": null,
       "underwriter": "한국투자증권,BNK투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2353",
-      "listingDate": null
+      "listingDate": "2026-12-21"
     },
     "2354": {
       "no": "2354",
@@ -277,23 +289,11 @@
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2358",
       "listingDate": null
     },
-    "2359": {
-      "no": "2359",
-      "name": "마더스제약",
-      "subStart": "2026-12-08",
-      "subEnd": "2026-12-09",
-      "finalPrice": null,
-      "hopePrice": "11,000~14,500",
-      "ratio": null,
-      "underwriter": "KB증권,NH투자증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2359",
-      "listingDate": null
-    },
     "2360": {
       "no": "2360",
       "name": "태석광학",
-      "subStart": "2026-12-14",
-      "subEnd": "2026-12-15",
+      "subStart": "2027-01-18",
+      "subEnd": "2027-01-19",
       "finalPrice": null,
       "hopePrice": "17,500~20,200",
       "ratio": null,
@@ -304,8 +304,8 @@
     "2361": {
       "no": "2361",
       "name": "이나인페이",
-      "subStart": "2026-12-16",
-      "subEnd": "2026-12-17",
+      "subStart": "2027-01-19",
+      "subEnd": "2027-01-20",
       "finalPrice": null,
       "hopePrice": "7,500~10,500",
       "ratio": null,
@@ -340,8 +340,8 @@
     "2364": {
       "no": "2364",
       "name": "범한메카텍(구.두산메카텍)",
-      "subStart": "2026-12-17",
-      "subEnd": "2026-12-18",
+      "subStart": "2027-01-25",
+      "subEnd": "2027-01-26",
       "finalPrice": null,
       "hopePrice": "22,800~28,000",
       "ratio": null,
