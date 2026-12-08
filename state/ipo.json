@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:50:27.987Z",
+  "updatedAt": "2026-12-08T08:23:18.434Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -282,7 +282,7 @@
       "name": "다비오",
       "subStart": "2026-12-09",
       "subEnd": "2026-12-10",
-      "finalPrice": null,
+      "finalPrice": "10,000",
       "hopePrice": "12,300~16,600",
       "ratio": null,
       "underwriter": "대신증권",
