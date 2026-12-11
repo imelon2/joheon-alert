@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:22:33.606Z",
+  "updatedAt": "2026-12-11T11:43:52.165Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -24,6 +24,18 @@
       "underwriter": "신한투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2322",
       "listingDate": "2026-10-29"
+    },
+    "2323": {
+      "no": "2323",
+      "name": "크리에이츠",
+      "subStart": "2026-10-20",
+      "subEnd": "2026-10-21",
+      "finalPrice": "15,000",
+      "hopePrice": "15,000~18,000",
+      "ratio": "6.92:1",
+      "underwriter": "삼성증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2323",
+      "listingDate": "2026-10-30"
     },
     "2325": {
       "no": "2325",
@@ -162,7 +174,7 @@
       "name": "제논",
       "subStart": "2026-12-14",
       "subEnd": "2026-12-15",
-      "finalPrice": null,
+      "finalPrice": "8,000",
       "hopePrice": "9,700~12,200",
       "ratio": null,
       "underwriter": "삼성증권",
@@ -224,7 +236,7 @@
       "subEnd": "2026-12-10",
       "finalPrice": "8,000",
       "hopePrice": "10,000~13,000",
-      "ratio": null,
+      "ratio": "1.60:1",
       "underwriter": "한국투자증권,BNK투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2353",
       "listingDate": "2026-12-21"
@@ -240,18 +252,6 @@
       "underwriter": "우리투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2354",
       "listingDate": "2026-12-14"
-    },
-    "2355": {
-      "no": "2355",
-      "name": "KTE",
-      "subStart": "2026-12-14",
-      "subEnd": "2026-12-15",
-      "finalPrice": null,
-      "hopePrice": "19,000~23,000",
-      "ratio": null,
-      "underwriter": "NH투자증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2355",
-      "listingDate": null
     },
     "2356": {
       "no": "2356",
@@ -318,12 +318,12 @@
       "name": "엠디에스코리아",
       "subStart": "2026-12-14",
       "subEnd": "2026-12-15",
-      "finalPrice": null,
+      "finalPrice": "11,500",
       "hopePrice": "9,500~11,500",
       "ratio": null,
       "underwriter": "미래에셋증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2362",
-      "listingDate": null
+      "listingDate": "2026-12-23"
     },
     "2363": {
       "no": "2363",
