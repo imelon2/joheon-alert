@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:53:36.823Z",
+  "updatedAt": "2026-12-15T16:10:48.128Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -176,7 +176,7 @@
       "subEnd": "2026-12-15",
       "finalPrice": "8,000",
       "hopePrice": "9,700~12,200",
-      "ratio": null,
+      "ratio": "123.88:1",
       "underwriter": "삼성증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2341",
       "listingDate": "2026-12-24"
@@ -260,7 +260,7 @@
       "subEnd": "2026-12-14",
       "finalPrice": "6,000",
       "hopePrice": "8,000~11,000",
-      "ratio": null,
+      "ratio": "41.38:1",
       "underwriter": "한국투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2356",
       "listingDate": "2026-12-22"
@@ -320,7 +320,7 @@
       "subEnd": "2026-12-15",
       "finalPrice": "11,500",
       "hopePrice": "9,500~11,500",
-      "ratio": null,
+      "ratio": "1795.57:1",
       "underwriter": "미래에셋증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2362",
       "listingDate": "2026-12-23"
