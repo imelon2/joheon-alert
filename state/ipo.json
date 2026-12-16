@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:54:08.462Z",
+  "updatedAt": "2026-12-16T09:56:30.162Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -24,18 +24,6 @@
       "underwriter": "신한투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2322",
       "listingDate": "2026-10-29"
-    },
-    "2323": {
-      "no": "2323",
-      "name": "크리에이츠",
-      "subStart": "2026-10-20",
-      "subEnd": "2026-10-21",
-      "finalPrice": "15,000",
-      "hopePrice": "15,000~18,000",
-      "ratio": "6.92:1",
-      "underwriter": "삼성증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2323",
-      "listingDate": "2026-10-30"
     },
     "2325": {
       "no": "2325",
@@ -328,10 +316,10 @@
     "2363": {
       "no": "2363",
       "name": "피지티",
-      "subStart": "2026-12-17",
-      "subEnd": "2026-12-18",
+      "subStart": "2027-01-26",
+      "subEnd": "2027-01-27",
       "finalPrice": null,
-      "hopePrice": "18,000~20,000",
+      "hopePrice": "15,000~18,000",
       "ratio": null,
       "underwriter": "한국투자증권,유안타증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2363",
@@ -359,6 +347,18 @@
       "ratio": null,
       "underwriter": "BNK투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2365",
+      "listingDate": null
+    },
+    "2366": {
+      "no": "2366",
+      "name": "제이앤티지",
+      "subStart": "2027-01-13",
+      "subEnd": "2027-01-14",
+      "finalPrice": null,
+      "hopePrice": "21,000~26,000",
+      "ratio": null,
+      "underwriter": "대신증권,NH투자증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2366",
       "listingDate": null
     }
   }
