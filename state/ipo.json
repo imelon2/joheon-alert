@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:24:49.892Z",
+  "updatedAt": "2026-12-22T03:28:00.569Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -12,18 +12,6 @@
       "underwriter": "하나증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2321",
       "listingDate": "2026-11-24"
-    },
-    "2322": {
-      "no": "2322",
-      "name": "티앤이코리아",
-      "subStart": "2026-10-20",
-      "subEnd": "2026-10-21",
-      "finalPrice": "15,300",
-      "hopePrice": "12,600~15,300",
-      "ratio": "1253.39:1",
-      "underwriter": "신한투자증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2322",
-      "listingDate": "2026-10-29"
     },
     "2325": {
       "no": "2325",
@@ -359,6 +347,18 @@
       "ratio": null,
       "underwriter": "대신증권,NH투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2366",
+      "listingDate": null
+    },
+    "2367": {
+      "no": "2367",
+      "name": "바이다",
+      "subStart": "2027-02-02",
+      "subEnd": "2027-02-03",
+      "finalPrice": null,
+      "hopePrice": "7,000~9,000",
+      "ratio": null,
+      "underwriter": "NH투자증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2367",
       "listingDate": null
     }
   }
