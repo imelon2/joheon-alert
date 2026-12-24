@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:27:51.482Z",
+  "updatedAt": "2026-12-24T02:53:18.278Z",
   "items": {
     "2321": {
       "no": "2321",
@@ -24,18 +24,6 @@
       "underwriter": "미래에셋증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2325",
       "listingDate": "2026-11-11"
-    },
-    "2328": {
-      "no": "2328",
-      "name": "인텔리빅스",
-      "subStart": "2026-10-21",
-      "subEnd": "2026-10-22",
-      "finalPrice": "9,000",
-      "hopePrice": "7,600~9,000",
-      "ratio": "1410.87:1",
-      "underwriter": "미래에셋증권",
-      "url": "http://www.38.co.kr/html/fund/?o=v&no=2328",
-      "listingDate": "2026-10-30"
     },
     "2329": {
       "no": "2329",
@@ -359,6 +347,18 @@
       "ratio": null,
       "underwriter": "NH투자증권",
       "url": "http://www.38.co.kr/html/fund/?o=v&no=2367",
+      "listingDate": null
+    },
+    "2368": {
+      "no": "2368",
+      "name": "비앤비코리아",
+      "subStart": "2027-01-21",
+      "subEnd": "2027-01-22",
+      "finalPrice": null,
+      "hopePrice": "60,000~70,000",
+      "ratio": null,
+      "underwriter": "미래에셋증권",
+      "url": "http://www.38.co.kr/html/fund/?o=v&no=2368",
       "listingDate": null
     }
   }
